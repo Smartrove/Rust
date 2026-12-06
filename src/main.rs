@@ -155,3 +155,37 @@
 //     // Display result
 //     println!("Result: {}", result);
 // }
+
+
+//ownership
+// fn main() {
+//     let name = String::from("Lateef");
+
+//     let another_name = name;
+
+//     println!("{}", another_name);
+// }
+
+
+//ownership clone
+// fn main() {
+//     let name = String::from("Lateef");
+
+//     let another_name = name.clone();
+
+//     println!("{}", name);
+//     println!("{}", another_name);
+// }
+
+//borrowing
+fn greet(name: &String) {
+    println!("Hello, {}", name);
+}
+
+fn main() {
+    let name = String::from("Lateef");
+
+    greet(&name);
+
+    println!("{}", name);
+}
